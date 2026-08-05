@@ -6,6 +6,7 @@ def is_number(num):
     else:
         return True
 
+
 def is_valid_mark(mark):
     if not is_number(mark):
         return False
